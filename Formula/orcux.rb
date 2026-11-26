@@ -5,23 +5,23 @@ class Orcux < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/borjamrd/orcux/releases/download/v0.3.0/orcux-aarch64-apple-darwin.tar.gz"
-      sha256 "0c3543411da8142f018f307e76ecc16c61e7b40ed0f7d93bc1d07485398789c9"
+      url "https://github.com/borjamrd/orcux/releases/download/v0.4.0/orcux-aarch64-apple-darwin.tar.gz"
+      sha256 "b8c3b976228c794ec940a07c49455f68eda1b4e238613709696a401e4df0f467"
     end
     on_intel do
-      url "https://github.com/borjamrd/orcux/releases/download/v0.3.0/orcux-x86_64-apple-darwin.tar.gz"
-      sha256 "bc6f3f43a8c4ca6ce34340037d8abc203716d19b8e769ffbda61c1c0b37a9fa1"
+      url "https://github.com/borjamrd/orcux/releases/download/v0.4.0/orcux-x86_64-apple-darwin.tar.gz"
+      sha256 "4e099190a77ae9718b538d7252f4d598896a850c1e0cff02c30bfbf1c9e80888"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/borjamrd/orcux/releases/download/v0.3.0/orcux-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "71b6b78c9e5c313bb9e3dfd137743ef3ed776fdb0899c3f582ac0497a226f946"
+      url "https://github.com/borjamrd/orcux/releases/download/v0.4.0/orcux-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "de9a9cb537fa86e6b3a73159bdc86d67a807c55ec6d125390bce73a5a2338ce2"
     end
     on_intel do
-      url "https://github.com/borjamrd/orcux/releases/download/v0.3.0/orcux-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "c3b27db2df372497974e3857dbe239b3fc394bd5ceb0197e9adb046f31622fa9"
+      url "https://github.com/borjamrd/orcux/releases/download/v0.4.0/orcux-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "ca614e564fd26c6e488dcccae9200edbe057f2c1b01dd0d80d8b44a08ccd5092"
     end
   end
 
