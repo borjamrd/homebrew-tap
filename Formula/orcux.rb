@@ -1,7 +1,6 @@
 class Orcux < Formula
   desc "Git worktrees, ports and terminals for several coding agents at once"
   homepage "https://github.com/borjamrd/orcux"
-  version "0.2.0"
   license "MIT"
 
   on_macos do
